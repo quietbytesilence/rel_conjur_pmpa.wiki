@@ -14,8 +14,7 @@ Bem-vindo à Wiki do projeto **Sistema de Levantamento Estatístico e Acompanham
 5. [Como Usar](#como-usar)
 6. [Estrutura do Código](#estrutura-do-código)
 7. [Contribuição](#contribuição)
-8. [Licença](#licença)
-9. [Contato](#contato)
+8. [Contato](#contato)
 
 ---
 
