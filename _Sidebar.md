@@ -47,7 +47,7 @@ Quer contribuir? Siga estas etapas:
 
 
 ### **Contato**
-- **Autor:** Gustavo Maciel  
+- **Autor:** Gustavo Carneiro  
 - **GitHub:** [@quietbytesilence](https://github.com/quietbytesilence)  
 - **Telegram:** [t.me/lievasomal](https://t.me/lievasomal)  
 
